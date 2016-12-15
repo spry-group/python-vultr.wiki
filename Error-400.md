@@ -1,4 +1,4 @@
-1. if you have error
+if you have error:
 
 `VultrError: Invalid API location. Check the URL that you are using`
 
